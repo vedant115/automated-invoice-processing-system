@@ -1,0 +1,38 @@
+## Ignore Visual Studio temporary files, build results, and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build folders
+bin/
+obj/
+**/Debug/
+**/Release/
+
+## Rider / JetBrains
+.idea/
+*.iws
+
+## VS Code
+.vscode/
+
+## OS files
+*.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+
+## SQLite database files (ignore by default - remove this line if you want the DB tracked)
+*.db
+*.db-shm
+*.db-wal
+
+## NuGet
+*.nupkg
+packages/
+
+## Node
+node_modules/
